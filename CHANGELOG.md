@@ -1,4 +1,6 @@
-# v0.2.0 development preview
+# v0.2.0
+
+Check overdue backups, datastore usage, verification and timestamps. Individual snapshot backups require an explicit gateway grant and management enabled in settings.
 
 Requires WristLab Gateway v2. Adds deeper browsing, service summaries, favourites, diagnostics and charts on supported metrics. Management requires explicit grants.
 
